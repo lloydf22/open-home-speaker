@@ -14,7 +14,7 @@ https://github.com/user-attachments/assets/418f71c2-c93f-4157-8822-78381ac32b1e
 
 ## Features
 
-- Two personalities with their own wake word, voice and ring colour; the second one sometimes interrupts
+- Two personalities with their own wake word, voice and ring color; the second one sometimes interrupts
 - Tap the ring to talk or to stop a reply, turn your finger around it for volume, auto-dimming LEDs
 - Tools: weather, travel time, calendar, smart home, PC diagnostics
 - Optional RVC voice conversion
