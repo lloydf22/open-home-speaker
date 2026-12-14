@@ -1,3 +1,6 @@
+
+
+
 # Open Home Speaker
 
 Give a 2016 Google Home a new brain. An ESP32-S3 drives the original top board (12-LED ring, two
@@ -6,7 +9,8 @@ wake word (Whisper), the thinking (Gemini with tools) and the voice (Piper, opti
 
 Not affiliated with or endorsed by Google.
 
-**[Watch the demo](docs/demo.mp4)** (uses custom character voices that are not included in this project)
+https://github.com/user-attachments/assets/418f71c2-c93f-4157-8822-78381ac32b1e
+* (This demo uses custom character voices that are not included in this project)
 
 ## Features
 
