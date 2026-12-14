@@ -1,0 +1,24 @@
+# secrets
+src/app/secrets.h
+.env
+*.env
+client_secret*.json
+token*.json
+credentials*.json
+
+# voice models (large, and each has its own licence)
+server/models/*
+!server/models/.gitkeep
+
+# build and editor files
+.pio/
+.vscode/
+__pycache__/
+.venv/
+*.log
+*.wav
+
+# generated audio, voice conversion models
+server/static/
+*.pth
+*.index

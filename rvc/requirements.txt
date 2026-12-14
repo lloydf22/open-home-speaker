@@ -1,0 +1,13 @@
+# RVC service. Use a SEPARATE venv (Python 3.10 is the safest for rvc-python):
+#   py -3.10 -m venv rvc\.venv
+#   rvc\.venv\Scripts\activate
+#   (install CUDA PyTorch first, per rvc-python's README, e.g.:
+#    pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118)
+#   pip install -r rvc\requirements.txt
+#   python rvc\rvc_service.py
+rvc-python
+flask
+python-dotenv
+soundfile
+scipy
+numpy
